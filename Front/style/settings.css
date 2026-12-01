@@ -181,7 +181,7 @@ body.light-theme .toggle-slider::before {
 }
 
 body.light-theme .toggle-switch input:checked + .toggle-slider {
-  background: var(--btn);
+  background: #ffffff;
 }
 
 body.light-theme .toggle-switch input:checked + .toggle-slider::before {

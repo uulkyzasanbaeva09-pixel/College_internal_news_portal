@@ -128,7 +128,7 @@ body.light-theme .meta-item img {
     filter: brightness(0) invert(0.3);
 }
 body.light-theme .meta-item{
-    color:#555555;
+    color:#000000;
 }
 body.light-theme .article-header h1{
     color:#000000;

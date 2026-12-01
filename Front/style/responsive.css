@@ -648,7 +648,7 @@ video {
     grid-template-areas: "brand actions";
     grid-template-rows: auto;
     min-height: 74px;
-}
+  }
 }
 
 @media (max-width: 767px) {
@@ -720,5 +720,43 @@ video {
 
   img {
     max-width: 100%;
+  }
+}
+
+.mobile-news-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.filter-icon-mobile {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  body.news-page .mobile-news-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+
+  body.news-page .mobile-news-title .main-title {
+    margin: 6px 0;
+  }
+
+  body.news-page .filter-icon-mobile {
+    display: block;
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    object-fit: contain;
+    cursor: pointer;
+  }
+
+  body.news-page .filters .filter-icon {
+    display: none;
   }
 }

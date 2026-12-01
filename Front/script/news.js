@@ -2,7 +2,9 @@ const filterBtns = document.querySelectorAll(".filter-btn");
 const cards = document.querySelectorAll(".new");
 const emptyState = document.getElementById("emptyState");
 const filterModal = document.getElementById("filterModal");
-const filterIcon = document.querySelector(".filter-icon");
+const filterIcons = document.querySelectorAll(
+  ".filter-icon, .filter-icon-mobile",
+);
 const resetBtn = document.getElementById("resetFilters");
 const applyBtn = document.getElementById("applyFilters");
 
@@ -28,11 +30,11 @@ filterBtns.forEach((btn) => {
   });
 });
 
-if (filterIcon) {
-  filterIcon.addEventListener("click", () => {
+filterIcons.forEach((icon) => {
+  icon.addEventListener("click", () => {
     filterModal.showModal();
   });
-}
+});
 
 filterModal.addEventListener("click", (e) => {
   if (e.target === filterModal) {
