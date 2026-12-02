@@ -443,7 +443,7 @@ body.light-theme .sidebar .exit:hover img {
 }
 
 
-@keyframes появление {
+@keyframes animation {
     from {
         opacity: 0;
     }

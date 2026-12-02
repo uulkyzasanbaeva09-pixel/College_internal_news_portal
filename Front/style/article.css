@@ -133,15 +133,15 @@ body.light-theme .meta-item{
 body.light-theme .article-header h1{
     color:#000000;
 }
-body.ligth-theme .article-body h2{
+body.light-theme .article-body h2{
     color:#000000;
 }
-body.ligth-theme .article-body p{
+body.light-theme .article-body p{
     color:#444;
 }
-body.ligth-theme .article-meta .heart svg{
+body.light-theme .article-meta .heart svg{
     stroke:#000000;
 }
-body.ligth-theme .article-meta .heart .active svg{
+body.light-theme .article-meta .heart.active svg{
     fill:#000000;
 }
